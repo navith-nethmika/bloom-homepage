@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kngu. - Floral Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="top-banner" id="top-banner">
+    <p>All featured product 50% off Shop Now</p>
+    <button class="close-banner-btn" id="close-banner" aria-label="Close">✕</button>
+  </div>
+
+  <header class="main-header" id="main-header">
+    <div class="container navbar-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-icon">✿</span> Kngu.
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#" class="active">HOME</a>
+        <a href="#shop">SHOP ▾</a>
+        <a href="#blog">BLOG ▾</a>
+        <a href="#pages">PAGES ▾</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="text" placeholder="Search our store" />
+          <button class="search-btn">🔍</button>
+        </div>
+        <button class="icon-btn">👤</button>
+        <button class="icon-btn cart-btn">
+          👜 <span class="cart-count">3</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-area">
+    <div class="container hero-wrapper">
+      <div class="hero-text-content">
+        <div class="badge-wrap">
+          <span class="badge-line"></span>
+          <p>20% Off For<br>New Members</p>
+        </div>
+        <h1>HAPPY MOTHER’S DAY!</h1>
+        <p class="subtitle">Bouquets your mom will love!</p>
+        <button class="btn btn-primary">START SHOPPING</button>
+      </div>
+      <div class="hero-image-wrap">
+        <img src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?w=800&q=80" alt="Mother's Day Bouquet" class="hero-main-img" />
+      </div>
+    </div>
+  </section>
+
+  <section class="services-strip">
+    <div class="container services-grid">
+      <div class="service-card">
+        <div class="service-icon" style="color: #ff6b6b;">🚚</div>
+        <div class="service-details">
+          <h4>Free Delivery</h4>
+          <p>Free shipping around the world for all orders over $120</p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="color: #48dbfb;">💳</div>
+        <div class="service-details">
+          <h4>Online Order</h4>
+          <p>Don't worry you can order Online by our Site</p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="color: #a55eea;">🌿</div>
+        <div class="service-details">
+          <h4>Freshness</h4>
+          <p>You have freshness flowers every single order</p>
+        </div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="color: #2ed573;">🎨</div>
+        <div class="service-details">
+          <h4>Made By Artists</h4>
+          <p>World for all made by artists orders over now</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shop-section" id="shop">
+    <div class="container">
+      <div class="section-title">
+        <h2>New Products</h2>
+        <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+      </div>
+      
+      <div class="product-grid">
+        <div class="product-item">
+          <div class="product-img-box">
+            <span class="status-badge red">Soldout</span>
+            <img src="https://images.unsplash.com/photo-1490750967868-88df5691b547?w=400&q=80" alt="Spring Snowflake" />
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★☆☆</div>
+            <h3>Spring Snowflake</h3>
+            <div class="price-tags"><span class="current-price">$19.00</span> <span class="old-price">$29.00</span></div>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <div class="product-img-box">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=400&q=80" alt="Rock Soapwort" />
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★★☆</div>
+            <h3>Rock Soapwort</h3>
+            <div class="price-tags"><span class="current-price">$50.00</span></div>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <div class="product-img-box">
+            <span class="status-badge black">-35%</span>
+            <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=400&q=80" alt="Scarlet Sage" />
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★☆☆</div>
+            <h3>Scarlet Sage</h3>
+            <div class="price-tags"><span class="current-price">$39.00</span> <span class="old-price">$60.00</span></div>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <div class="product-img-box">
+            <img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?w=400&q=80" alt="Foxglove Flower" />
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★★☆</div>
+            <h3>Foxglove Flower</h3>
+            <div class="price-tags"><span class="current-price">$79.00</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="promo-area">
+    <div class="container promo-wrap">
+      <div class="promo-gallery">
+        <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?w=500&q=80" alt="Flowers" class="img-left" />
+        <img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=500&q=80" alt="More Flowers" class="img-right" />
+      </div>
+      <div class="promo-text">
+        <h2>Surprise Your Valentine! Let us arrange a smile For Her.</h2>
+        <p>Where flowers are our inspiration to create lasting memories. Whatever the occasion inspiration to create lasting memories...</p>
+        <ul class="benefit-list">
+          <li>Hand picked just for you.</li>
+          <li>Arranged with pure love.</li>
+          <li>Delivered fresh to your door.</li>
+        </ul>
+        <button class="btn btn-primary">MORE DETAILS</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="shop-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Items</h2>
+        <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+      </div>
+      
+      <div class="category-tabs">
+        <button class="tab-btn active">NEW</button>
+        <button class="tab-btn">FEATURED</button>
+        <button class="tab-btn">BEST SELLERS</button>
+      </div>
+
+      <div class="product-grid" id="dynamic-grid">
+        <div class="product-item">
+          <div class="product-img-box">
+            <span class="status-badge black">-34%</span>
+            <img src="https://images.unsplash.com/photo-1596431940989-130f402c3327?w=400&q=80" alt="Lily Majesty Palm" />
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★☆☆</div>
+            <h3>Lily Majesty Palm</h3>
+            <div class="price-tags"><span class="current-price">$19.00</span> <span class="old-price">$29.00</span></div>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <div class="product-img-box">
+            <span class="status-badge black">-10%</span>
+            <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=400&q=80" alt="Wild Roses" />
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★★☆</div>
+            <h3>Wild Roses</h3>
+            <div class="price-tags"><span class="current-price">$19.00</span> <span class="old-price">$21.00</span></div>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <div class="product-img-box">
+            <span class="status-badge red">Soldout</span>
+            <img src="https://images.unsplash.com/photo-1490750967868-88df5691b547?w=400&q=80" alt="Spring Snowflake" />
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★★☆</div>
+            <h3>Spring Snowflake</h3>
+            <div class="price-tags"><span class="current-price">$19.00</span> <span class="old-price">$29.00</span></div>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <div class="product-img-box">
+            <span class="status-badge black">-27%</span>
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?w=400&q=80" alt="Rock Soapwort" />
+          </div>
+          <div class="product-meta">
+            <div class="rating">★★★☆☆</div>
+            <h3>Rock Soapwort</h3>
+            <div class="price-tags"><span class="current-price">$55.00</span> <span class="old-price">$75.00</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="feedback-section">
+    <div class="container feedback-wrap">
+      <div class="feedback-body">
+        <blockquote>
+          "Felis eu pede mollis pretium. Nullam dictum felis eu pede mollis pretium. Integer tincidunt. Cras dapibus lingua. felis eu pede mollis pretium."
+        </blockquote>
+        <div class="client-info">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Torvi" class="client-avatar" />
+          <h4>TORVI / COO</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="team-section" id="pages">
+    <div class="container">
+      <div class="section-title">
+        <h2>Flower Experts</h2>
+        <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+      </div>
+      <div class="team-grid">
+        <div class="member-card">
+          <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=300&q=80" alt="Marcos Alonso" />
+          <h4>Marcos Alonso</h4>
+          <p>Biologist</p>
+        </div>
+        <div class="member-card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&q=80" alt="Shara friken" />
+          <h4>Shara friken</h4>
+          <p>Photographer</p>
+        </div>
+        <div class="member-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=300&q=80" alt="Torvi greac" />
+          <h4>Torvi greac</h4>
+          <p>Founder</p>
+        </div>
+        <div class="member-card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&q=80" alt="Alonso Gomej" />
+          <h4>Alonso Gomej</h4>
+          <p>Florist</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="articles-section" id="blog">
+    <div class="container">
+      <div class="section-title">
+        <h2>From Our Blog</h2>
+        <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1487530811015-780780169993?w=600&q=80" alt="Flower Beauty" />
+          <div class="article-content">
+            <h4>Flower Beauty</h4>
+            <p class="post-meta">By <span>Shopify Team HasTheme</span> / August 12, 2026</p>
+            <p class="post-excerpt">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt...</p>
+            <div class="article-footer">
+              <a href="#" class="read-link">Continue Reading</a>
+              <span>💬 0</span>
+            </div>
+          </div>
+        </article>
+        
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=600&q=80" alt="Local Florists" />
+          <div class="article-content">
+            <h4>Local Florists</h4>
+            <p class="post-meta">By <span>Shopify Team HasTheme</span> / August 12, 2026</p>
+            <p class="post-excerpt">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt...</p>
+            <div class="article-footer">
+              <a href="#" class="read-link">Continue Reading</a>
+              <span>💬 0</span>
+            </div>
+          </div>
+        </article>
+        
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1464013778555-8e723c2f01f8?w=600&q=80" alt="Flower Power" />
+          <div class="article-content">
+            <h4>Flower Power</h4>
+            <p class="post-meta">By <span>Shopify Team HasTheme</span> / August 12, 2026</p>
+            <p class="post-excerpt">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt...</p>
+            <div class="article-footer">
+              <a href="#" class="read-link">Continue Reading</a>
+              <span>💬 0</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter-area">
+    <div class="container newsletter-box">
+      <h2>Join The Colorful Bunch!</h2>
+      <form id="subscribe-form">
+        <div class="input-wrapper">
+          <span>✉</span>
+          <input type="email" placeholder="Your email address" required />
+        </div>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="main-footer" id="contact">
+    <div class="container footer-layout">
+      <div class="footer-about">
+        <a href="#" class="brand-logo footer-logo">
+          <span class="logo-icon">✿</span> Kngu.
+        </a>
+        <p>A perfect blend of creativity, energy, communication, happiness and love. Let us arrange a smile for you.</p>
+        <div class="social-links">
+          <a href="#">FB</a>
+          <a href="#">TW</a>
+          <a href="#">IG</a>
+        </div>
+      </div>
+      
+      <div class="footer-widget">
+        <h4>INFORMATION</h4>
+        <ul>
+          <li><a href="#">Search Terms</a></li>
+          <li><a href="#">Advanced Search</a></li>
+          <li><a href="#">Helps & Faqs</a></li>
+          <li><a href="#">Store Location</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-widget">
+        <h4>MY ACCOUNT</h4>
+        <ul>
+          <li><a href="#">Delivery</a></li>
+          <li><a href="#">Legal Notice</a></li>
+          <li><a href="#">Secure payment</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-widget">
+        <h4>HELP</h4>
+        <ul>
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Pricing Plans</a></li>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Returns</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-copyright">
+      <div class="container copyright-flex">
+        <p>Copyright 2026. All Rights Reserved</p>
+        <div class="payment-badges">
+          <span>💳 Visa</span>
+          <span>💳 MasterCard</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
